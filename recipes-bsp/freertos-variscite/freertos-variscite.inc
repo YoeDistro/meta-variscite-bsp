@@ -7,7 +7,7 @@ LICENSE = "BSD-3-Clause"
 
 # inherit cmake
 DEPENDS:append = " cmake-native cortexm-toolchain-cross (=${CM_GCC})"
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 
 SRC_URI = " \
     git://github.com/varigit/freertos-variscite.git;protocol=https;branch=${MCUXPRESSO_BRANCH}; \
@@ -370,7 +370,7 @@ FILES:${PN}-nxp-ethos += "\
 RPROVIDES:${PN}-nxp-ethos = "ethos-u-firmware"
 
 INHIBIT_PACKAGE_STRIP = "1"
-INHIBIT_PACKAGE_DEBUG_SPLIT = "1"
+INHIBIT_PACKAGE_DEBUG_SPLIT = True
 
 # Firmware files are run on M4/M7
 INSANE_SKIP = "arch"
