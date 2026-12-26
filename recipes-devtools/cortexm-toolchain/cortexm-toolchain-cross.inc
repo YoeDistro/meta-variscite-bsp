@@ -4,7 +4,7 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/BSD-3-Clause;md5=550794465ba0ec
 SECTION = "BSP"
 
 # We do not need to build anything
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 
 # These are needed for compability with cross package naming conventions
 PN = "cortexm-toolchain-cross-${TUNE_PKGARCH}"
